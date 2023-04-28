@@ -15,4 +15,4 @@ Maps can be loaded from a number of sources:
 - **if you're running the desktop version:** you can also select any .dat file from an unzipped beatmap through the file explorer. When loading a map from your local files on the desktop version, zipped or unzipped, you can tap R or click the reload button to immediately update the preview to any changes
 
 ### How can I report issues?
-Reporting issues effectively is very important to getting them actually fixed. You can find more info on how to make a good issue report in the [developing guide](https://github.com/AllPoland/ArcViewer/blob/main/DEVELOPERS.md).
+Reporting issues effectively is very important to getting them actually fixed. You can find more info on how to make a good issue report in the [developing guide](https://github.com/AllPoland/ArcViewer/blob/main/DEVELOPERS.md#bug-reports).
