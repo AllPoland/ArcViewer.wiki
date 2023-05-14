@@ -7,6 +7,11 @@ This is detailed in a [dedicated page](https://github.com/AllPoland/ArcViewer/wi
 ### [Web Version] ArcViewer doesn't load and the browser shows an error "Runtime Error: memory access out of bounds."
 This can happen when ArcViewer updates, and is likely an issue with browser caching. A hard refresh (ctrl+F5 in most browsers) appears to consistently fix the issue.
 
+### ArcViewer doesn't work on Safari!!!!!
+Safari unfortunately doesn't support the OGG file format, which is used by the vast majority of maps. This is something that I can't currently fix. On top of that, Safari is only available on Apple operating systems, which means I can't reasonably test support for it myself.
+
+For the foreseeable future, if you'd like to use ArcViewer, use another browser.
+
 ### How can I load maps?
 Maps can be loaded from a number of sources:
 - pasting a map key from [BeatSaver](https://beatsaver.com/) (the numbers and letters next to the "key" icon on a map card)
