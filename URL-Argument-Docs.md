@@ -14,6 +14,8 @@ The available arguments are as follows:
 
 - `difficulty`: the difficulty level to load by default. If either `url` or `id` are present, the specified difficulty will be set when the map loads. If `mode` is not present, the map's default characteristic will be searched for matching difficulties. Otherwise, the specified characteristic will be searched. If the difficulty doesn't exist in the characteristic, the default (highest) difficulty will be loaded instead. Valid values for `difficulty` are: `Easy`, `Normal`, `Hard`, `Expert`, `ExpertPlus` (case insensitive)
 
+- `noProxy`: if `url` is present and this is set to true, the download will not be routed through the CORS proxy. Add `noProxy=true` if the download source has CORS headers or is being hosted locally.
+
 **So, a shareable ArcViewer link that directs to a preview of [Knock2 - dashstar* (Mapped by Phøenix & Timeweaver)](https://beatsaver.com/maps/2f187), One Saber, Expert, starting at 1:27, would be:**
 
 https://allpoland.github.io/ArcViewer/?id=2f187&t=87&mode=OneSaber&difficulty=Expert
