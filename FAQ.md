@@ -7,10 +7,14 @@ This is detailed in a [dedicated page](https://github.com/AllPoland/ArcViewer/wi
 ### [Web Version] ArcViewer doesn't load and the browser shows an error "Runtime Error: memory access out of bounds."
 This can happen when ArcViewer updates, and is likely an issue with browser caching. A hard refresh (ctrl+F5 in most browsers) appears to consistently fix the issue.
 
-### ArcViewer doesn't work on Safari!!!!!
-Safari unfortunately doesn't support the OGG file format, which is used by the vast majority of maps. This is something that I can't currently fix. On top of that, Safari is only available on Apple operating systems, which means I can't reasonably test support for it myself.
+### My framerate is really bad!
+While ArcViewer is a pretty small web app, it's still a 3D application and isn't dirt cheap to run. I'm always doing work to optimize it as much as I can, but many old computers and mobile devices will struggle to run it at a good framerate.
 
-For the foreseeable future, if you'd like to use ArcViewer, use another browser.
+However, there are some settings you can change to get the highest framerate possible:
+- **Render scale** under the "graphics" tab reduces the resolution of the app and will usually improve framerates *massively*
+- **Bloom** also under graphics settings - reducing this to 0 will disable bloom, and save on graphics performance
+- **Static lights** under the "visuals" tab disables the lightshow entirely, and saves a bunch on processing power
+- **Light glow** under visuals - just like bloom, setting this to 0 will disable the light glow and save on graphics processing
 
 ### How can I load maps?
 Maps can be loaded from a number of sources:
