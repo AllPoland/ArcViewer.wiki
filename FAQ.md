@@ -17,8 +17,8 @@ While ArcViewer is a pretty small web app, it's still a 3D application and isn't
 
 However, there are some settings you can change to get the highest framerate possible:
 - **Render scale** under the "graphics" tab reduces the resolution of the app and will usually improve framerates *massively*
-- **Bloom** also under graphics settings - reducing this to 0 will disable bloom, and save on graphics performance
-- **Static lights** under the "visuals" tab disables the lightshow entirely, and saves a bunch on processing power
+- **Static lights** under the "visuals" tab, or on the right of the timebar, disables the lightshow entirely and saves a bunch on processing power
+- **Bloom** also under graphics settings - reducing this to 0 will disable bloom and save on graphics performance
 - **Light glow** under visuals - just like bloom, setting this to 0 will disable the light glow and save on graphics processing
 
 ## How can I load maps?
