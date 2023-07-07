@@ -1,13 +1,13 @@
 # FAQ
 Not really frequently asked questions, more just questions that have a simple answer.
 
-### Which version of ArcViewer should I use?
+## Which version of ArcViewer should I use?
 This is detailed in a [dedicated page](https://github.com/AllPoland/ArcViewer/wiki/Which-Version-Should-I-Use%3f).
 
-### [Web Version] ArcViewer doesn't load and the browser shows an error "Runtime Error: memory access out of bounds."
+## [Web Version] ArcViewer doesn't load and the browser shows an error "Runtime Error: memory access out of bounds."
 This can happen when ArcViewer updates, and is likely an issue with browser caching. A hard refresh (ctrl+F5 in most browsers) appears to consistently fix the issue.
 
-### My framerate is really bad!
+## My framerate is really bad!
 
 If your framerate is absolutely terrible (like single digits terrible) in the browser version, it's likely that "hardware acceleration" is disabled in your browser settings. This means web apps aren't able to use your graphics card, which makes 3D apps (like ArcViewer) run horribly.
 
@@ -21,7 +21,7 @@ However, there are some settings you can change to get the highest framerate pos
 - **Static lights** under the "visuals" tab disables the lightshow entirely, and saves a bunch on processing power
 - **Light glow** under visuals - just like bloom, setting this to 0 will disable the light glow and save on graphics processing
 
-### How can I load maps?
+## How can I load maps?
 Maps can be loaded from a number of sources:
 - pasting a map key from [BeatSaver](https://beatsaver.com/) (the numbers and letters next to the "key" icon on a map card)
 - pasting a direct URL for a map on BeatSaver (for example, https://beatsaver.com/maps/ff9)
@@ -29,5 +29,5 @@ Maps can be loaded from a number of sources:
 - selecting a .zip file from your own files by clicking the "open explorer" button
 - **if you're running the desktop version:** you can also select any .dat file from an unzipped beatmap through the file explorer. When loading a map from your local files on the desktop version, zipped or unzipped, you can tap R or click the reload button to immediately update the preview to any changes
 
-### How can I report issues?
+## How can I report issues?
 Reporting issues effectively is very important to getting them actually fixed. You can find more info on how to make a good issue report in the [developing guide](https://github.com/AllPoland/ArcViewer/blob/main/DEVELOPERS.md#bug-reports).
