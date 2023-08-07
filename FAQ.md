@@ -13,7 +13,7 @@ If your framerate is absolutely terrible (like single digits terrible) in the br
 
 **Before checking ArcViewer settings, make sure you enable hardware acceleration in your browser first!!**
 
-While ArcViewer is a pretty small web app, it's still a 3D application and isn't dirt cheap to run. I'm always working to optimize it as much as I can, but many old computers and mobile devices will struggle to run it at a good framerate, and different browser/hardware combinations will perform differently.
+While ArcViewer is a pretty small web app, it's still a 3D application and isn't dirt cheap to run. I try optimize it as much as I can, but many old computers and mobile devices will struggle to run it at a good framerate, and different browser/hardware combinations will perform differently.
 
 However, there are some settings you can change to get the highest framerate possible:
 - **Render scale** under the "graphics" tab reduces the resolution of the app and will usually improve framerates *massively*
