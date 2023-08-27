@@ -19,7 +19,7 @@ However, there are some settings you can change to get the highest framerate pos
 - **Render scale** under the "graphics" tab reduces the resolution of the app and will usually improve framerates *massively*
 - **Static lights** under the "visuals" tab, or on the right of the timebar, disables the lightshow entirely and saves a bunch on processing power
 - **Bloom** also under graphics settings - reducing this to 0 will disable bloom and save on graphics performance
-- **Light glow** under visuals - just like bloom, setting this to 0 will disable the light glow and save on graphics processing
+- **Fog Quality** under graphics - adjusts the resolution of the fog. Low values can save a large amount of graphics performance but cause flickering
 
 ## How can I load maps?
 Maps can be loaded from a number of sources:
