@@ -37,8 +37,9 @@ I.E. a command line call with arguments on windows would be: `Path\To\ArcViewer.
 
 Command line arguments support all of the URL arguments and function identically, with the exception of `noProxy`, which does nothing because the desktop version never uses a CORS proxy anyway.
 
-Additionally, the `path` argument can be used to specify a directory to load a map from. This is unique to the desktop version, and must be a valid path to a directory containing a valid beatmap, a .zip containing a valid beatmap, or one of the .dat files in a beatmap directory. This causes the map to immediately begin loading when ArcViewer starts, and `t`, `mode`, and `difficulty` can all be used as normal. Both the `id` and `url` arguments take precedence over `path` if they are present.
+Additionally, the `path` argument can be used to specify a directory to load a map from. This is unique to the desktop version, and must be a valid path to a directory containing a valid beatmap, a .zip containing a valid beatmap, or one of the .dat files in a beatmap directory.
+- This causes the map to immediately begin loading when ArcViewer starts, and `t`, `mode`, and `difficulty` can all be used as normal.
+- Both the `id` and `url` arguments take precedence over `path` if they are present.
+- **NOTE:** When using the `path` argument, you should surround the entire argument with quotation marks `"` in order to treat the path as a single argument,<br>I.E. `Path\To\ArcViewer.exe "path=Path\To\Map\File\With Space\Map.zip"`<br>Otherwise, if the path contains spaces, it will be treated as multiple arguments and will break.
 
-**NOTE:** When using the `path` argument, you should surround the entire argument with quotation marks `"` in order to treat the path as a single argument,<br>I.E. `Path\To\ArcViewer.exe "path=Path\To\Map\File\With Space\Map.zip"`<br>Otherwise, if the path contains spaces, it will be treated as multiple arguments and will break.
-
-Surrounding other arguments with quotes will also cause whitespace to be treated as a single argument, although adding spaces to anything other than the `value` of the `path` argument will not work.
+Surrounding other arguments with quotes will also cause whitespace to be treated as a single argument, although adding spaces to anything other than the value of the `path` argument will not work.
