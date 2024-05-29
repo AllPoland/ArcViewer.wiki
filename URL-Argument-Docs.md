@@ -1,3 +1,5 @@
+## URL Arguments
+
 It's possible to link to the web version of ArcViewer with a set map, difficulty, and start time using URL arguments. This can be used for sharing maps or implementing preview links in map repositories, Discord bots, etc.
 
 To add arguments to your link, add a `?` to the end of the URL (https://allpoland.github.io/ArcViewer/), followed by an argument `argument=value`.
