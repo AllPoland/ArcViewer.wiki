@@ -28,6 +28,15 @@ The available arguments are as follows:
 - `scoreID`: a valid [BeatLeader](https://www.beatleader.xyz/) score ID, who's replay will automatically be fetched and loaded. Acts the same as `replayURL`.
   - **NOTE:** `mode` and `difficulty` do not work when loading a replay, since the difficulty will be automatically selected based on the replay metadata.
 
+- `firstPerson`: if replayURL or scoreID are present, and this is set to true, the replay will start in first-person mode. The user will still be able to exit first person after loading with the keybind F, or by clicking the first person toggle button.
+
+- `uiOff`: if set to true, the UI will be hidden by default upon loading the map/replay. The user will still be able to re-enable it with the keybind H.
+
+- `autoPlay`: if set to true, the map/replay will immediately begin playing after loading.
+  - **WARNING:** due to browser security features, any audio (and thus, the map/replay) is not allowed to start until the user interacts with the web page. If you are using `autoPlay` in a web URL, **ENSURE THE USER HAS INTERACTED WITH THE WEB PAGE** before loading.
+
+- `loop`: if set to true, playback will restart immediately after reaching the end, instead of stopping.
+
 **So, a shareable ArcViewer link that directs to a preview of [Knock2 - dashstar* (Mapped by Phøenix & Timeweaver)](https://beatsaver.com/maps/2f187), One Saber, Expert, starting at 1:27, would be:**
 
 https://allpoland.github.io/ArcViewer/?id=2f187&t=87&mode=OneSaber&difficulty=Expert
