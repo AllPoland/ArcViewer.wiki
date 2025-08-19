@@ -41,7 +41,7 @@ The available arguments are as follows:
     - **NOTE PART 2:** first person and orthographic camera modes count as settings, although they aren't edited in the same way as regular settings. These are also included in overrides, but you may need to enter a map/replay and modify these before exporting.
     - **NOTE PART 3:** some settings (such as loading/cache configuration, expensive graphics settings, or static lights) are not able to be overidden. These settings will automatically be ignored. Additionally, the user may choose to disable settings overrides entirely.
 
-**So, a shareable ArcViewer link that directs to a preview of [Knock2 - dashstar* (Mapped by Phøenix & Timeweaver)](https://beatsaver.com/maps/2f187), One Saber, Expert, starting at 1:27, would be:**
+**For example, a shareable ArcViewer link that directs to a preview of [Knock2 - dashstar* (Mapped by Phøenix & Timeweaver)](https://beatsaver.com/maps/2f187), One Saber, Expert, starting at 1:27, would be:**
 
 https://allpoland.github.io/ArcViewer/?id=2f187&t=87&mode=OneSaber&difficulty=Expert
 
@@ -59,4 +59,4 @@ Additionally, the `path` argument can be used to specify a directory to load a m
 - Both the `id` and `url` arguments take precedence over `path` if they are present.
 - **NOTE:** When using the `path` argument, you should surround the entire argument with quotation marks `"` in order to treat the path as a single argument,<br>I.E. `Path\To\ArcViewer.exe "path=Path\To\Map\File\With Space\Map.zip"`<br>Otherwise, if the path contains spaces, it will be treated as multiple arguments and will break.
 
-Surrounding other arguments with quotes will also cause whitespace to be treated as a single argument, although adding spaces to anything other than the value of the `path` argument will not work.
+Surrounding other arguments with quotes will also cause whitespace to be treated as a single argument, although adding spaces to anything other than the value of the `path` argument is unnecessary.
